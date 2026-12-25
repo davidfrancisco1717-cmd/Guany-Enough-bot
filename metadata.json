@@ -1,0 +1,6 @@
+{
+  "name": "GUANY IQ BOT",
+  "description": "GUANY IQ BOT — Robô de Operações com Inteligência Artificial",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
